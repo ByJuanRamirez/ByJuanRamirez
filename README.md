@@ -6,8 +6,11 @@
     <a href="https://www.linkedin.com/in/byjuanramirez/" target="_blank">
       <img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
     </a>
-    <a href="mailto:juanchoramiez2001@gmail.com">
+    <a href="mailto:juanchoramirez2001@gmail.com">
       <img src="https://img.shields.io/badge/-Email-%23D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
+    </a>
+    <a href="https://byjuanramirez.github.io/" target="_blank">
+      <img src="https://img.shields.io/badge/Portafolio-1F5EFF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portafolio">
     </a>
     <a href="https://github.com/ByJuanRamirez" target="_blank">
       <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
@@ -23,7 +26,7 @@ No solo es código; **son soluciones digitales agiles que generan impacto**. Com
 
 - 🎯 **Propuesta de Valor:** Desarrollo de aplicaciones web modernas, rápidas y escalables, fusionando un diseño intuitivo con arquitecturas robustas.
 - 🧠 **Filosofía de Trabajo:** Apuesto por el código escalable, enfocado en la ux del usuario y con mentalidad de aprendizaje continuo.
-- 📈 **Trayectoria:** Más de 2 años de experiencia y resolviendo problemas complejos en la industria tecnológica.
+- 📈 **Trayectoria:** Un ERP en producción con más de 1.880 commits en 13 meses, agentes de IA en Telegram y automatizaciones. Casos de estudio en [byjuanramirez.github.io](https://byjuanramirez.github.io/proyectos/).
 - 🤝 **Colaboración:** Siempre abierto a nuevos retos profesionales, proyectos innovadores y oportunidades de networking.
 
 ---
