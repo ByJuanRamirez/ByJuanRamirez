@@ -9,7 +9,7 @@
     <a href="mailto:juanchoramirez2001@gmail.com">
       <img src="https://img.shields.io/badge/-Email-%23D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
     </a>
-    <a href="https://byjuanramirez.github.io/" target="_blank">
+    <a href="https://byjuanramirez.com/" target="_blank">
       <img src="https://img.shields.io/badge/Portafolio-1F5EFF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portafolio">
     </a>
     <a href="https://github.com/ByJuanRamirez" target="_blank">
@@ -26,7 +26,7 @@ No solo es código; **son soluciones digitales agiles que generan impacto**. Com
 
 - 🎯 **Propuesta de Valor:** Desarrollo de aplicaciones web modernas, rápidas y escalables, fusionando un diseño intuitivo con arquitecturas robustas.
 - 🧠 **Filosofía de Trabajo:** Apuesto por el código escalable, enfocado en la ux del usuario y con mentalidad de aprendizaje continuo.
-- 📈 **Trayectoria:** Un ERP en producción con más de 1.880 commits en 13 meses, agentes de IA en Telegram y automatizaciones. Casos de estudio en [byjuanramirez.github.io](https://byjuanramirez.github.io/proyectos/).
+- 📈 **Trayectoria:** Un ERP en producción con más de 1.880 commits en 13 meses, agentes de IA en Telegram y automatizaciones. Casos de estudio en [byjuanramirez.com](https://byjuanramirez.com/proyectos/).
 - 🤝 **Colaboración:** Siempre abierto a nuevos retos profesionales, proyectos innovadores y oportunidades de networking.
 
 ---
